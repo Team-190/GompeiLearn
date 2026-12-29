@@ -20,7 +20,7 @@ These rules apply to any student/mentor developing code for any of the FRC 190 r
 * All 2kxx-Robot-Code Repositories
 * GompeiLib
 * GompeiVision
-* GV-OS
+* GompeiOS
 * etc.
 
 ## What This Applies To
