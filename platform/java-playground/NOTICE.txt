@@ -8,7 +8,7 @@ OpenJDK (the Java compiler, inside compiler.wasm)
   GNU General Public License, version 2, with the Classpath Exception, https://openjdk.org/legal/gplv2+ce.html
   Source: https://github.com/openjdk/jdk25u at 6c48f4ed707bf0b15f9b6098de30db8aae6fa40f, with the
   changes and build in teavm-javac at the commit in training/toolchain.json of
-  https://github.com/Team-190/190-Software-Knowledge-Base
+  https://github.com/Team-190/GompeiLearn
 
 WPILib (robot.jar)          https://github.com/wpilibsuite/allwpilib
   Copyright FIRST and other WPILib contributors. BSD 3-Clause,

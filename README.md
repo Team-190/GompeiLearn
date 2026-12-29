@@ -1,6 +1,6 @@
-# FRC 190 Software Knowledge Base
+# GompeiLearn
 
-Team 190's software knowledge base and training platform. It has reference material on the full
+GompeiLearn is Team 190's software knowledge base and training platform. It has reference material on the full
 stack of competition robot software (Java, robot code architecture, controls, networking, vision
 and localization, and engineering practices). It also has hands-on trainings, where students write
 real robot code in a built-in browser IDE and simulate it on the team's server.

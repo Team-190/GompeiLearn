@@ -1,6 +1,6 @@
-# FRC 190 Programming Knowledge Base
+# GompeiLearn
 
-The FRC 190 Programming Knowledge Base is a structured training curriculum designed to teach students how to develop, understand, and maintain competition-level robot software for FIRST Robotics Competition robots. 
+GompeiLearn, the FRC 190 programming knowledge base, is a structured training curriculum designed to teach students how to develop, understand, and maintain competition-level robot software for FIRST Robotics Competition robots. 
 This curriculum covers the full stack of robotics software engineering, starting from fundamental Java programming concepts and progressing through advanced robot architecture, control systems, localization, vision processing, and collaborative software development practices.
 
 The primary goal of the knowledge base is to develop students who can:
