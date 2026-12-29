@@ -6,7 +6,7 @@ import remarkMath from 'remark-math';
 import rehypeKatex from 'rehype-katex';
 
 const config: Config = {
-  title: 'FRC 190 Software Knowledge Base',
+  title: 'GompeiLearn',
   favicon: 'img/team190_hat_FINAL2.svg',
 
   // Set the production URL of your site here
@@ -15,7 +15,7 @@ const config: Config = {
 
   // GitHub pages deployment config.
   organizationName: 'Team-190', // Usually your GitHub org/user name.
-  projectName: '190-Software-Knowledge-Base', // Usually your repo name.
+  projectName: 'GompeiLearn', // Usually your repo name.
 
   customFields: {
     // Training platform server (platform/server). Override for local dev:
@@ -95,7 +95,7 @@ const config: Config = {
       respectPrefersColorScheme: false,
     },
     navbar: {
-      title: '190 Software Knowledge Base',
+      title: 'GompeiLearn',
 
       items: [
         {
@@ -135,7 +135,7 @@ const config: Config = {
           className: 'navbar-frc190-link',
         },
         {
-          href: 'https://github.com/Team-190/190-Software-Knowledge-Base',
+          href: 'https://github.com/Team-190/GompeiLearn',
           label: 'GitHub',
           position: 'right',
           className: 'navbar-github-link',

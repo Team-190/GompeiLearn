@@ -1,6 +1,6 @@
 [Unit]
 Description=FRC 190 training server (IDE backend, student sandboxes, AdvantageScope Lite)
-Documentation=https://github.com/Team-190/190-Software-Knowledge-Base/tree/main/platform
+Documentation=https://github.com/Team-190/GompeiLearn/tree/main/platform
 Requires=docker.service
 After=docker.service network-online.target
 Wants=network-online.target

@@ -21,7 +21,7 @@ import (
 // older one in place. A bare .msi installed over it would upgrade the files but add a second
 // entry, leaving the setup's behind with the old version.
 const (
-	releasesURL      = "https://api.github.com/repos/Team-190/190-Software-Knowledge-Base/releases?per_page=30"
+	releasesURL      = "https://api.github.com/repos/Team-190/GompeiLearn/releases?per_page=30"
 	releaseTagPrefix = "windows-v"
 	setupAssetName   = "frc190-training-setup.exe"
 )
